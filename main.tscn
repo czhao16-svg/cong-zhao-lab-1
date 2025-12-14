@@ -1,0 +1,33 @@
+[gd_scene load_steps=5 format=3 uid="uid://cjlehx1p2dxqk"]
+
+[ext_resource type="Texture2D" uid="uid://bj5rvp1kp8gfk" path="res://icon.svg" id="1_h2yge"]
+[ext_resource type="Script" uid="uid://df1utd8fscp8i" path="res://player.gd" id="2_1bvp3"]
+[ext_resource type="Script" uid="uid://dh4e7c65cttxg" path="res://sprite_2d_2.gd" id="3_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://gp80a4sbcxuq" path="res://tree.tscn" id="3_lquwl"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="ColorRect" type="ColorRect" parent="."]
+modulate = Color(0, 1, 1, 1)
+offset_left = -918.0
+offset_top = -507.0
+offset_right = 922.0
+offset_bottom = 522.0
+
+[node name="player" type="Sprite2D" parent="."]
+texture = ExtResource("1_h2yge")
+script = ExtResource("2_1bvp3")
+
+[node name="Camera2D" type="Camera2D" parent="player"]
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+modulate = Color(1.645049, 0, 0.051300745, 1)
+position = Vector2(316, -245)
+texture = ExtResource("1_h2yge")
+script = ExtResource("3_1bvp3")
+
+[node name="Node2D" parent="." instance=ExtResource("3_lquwl")]
+position = Vector2(-477, 19)
+
+[node name="Node2D2" parent="." instance=ExtResource("3_lquwl")]
+position = Vector2(-414, -178)

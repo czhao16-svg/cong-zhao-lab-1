@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://gp80a4sbcxuq"]
+
+[ext_resource type="Texture2D" uid="uid://bj5rvp1kp8gfk" path="res://icon.svg" id="1_brfkd"]
+[ext_resource type="Script" uid="uid://csqcm1cgq5t0b" path="res://sprite_2d.gd" id="2_nnvrw"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(0.5583488, 0.911972, 0, 1)
+texture = ExtResource("1_brfkd")
+script = ExtResource("2_nnvrw")
